@@ -1,0 +1,2 @@
+# 本目录存放游戏图片资源（png/jpg）
+# 资源通过 src/ui/art.ts 的 import.meta.glob 自动加载
